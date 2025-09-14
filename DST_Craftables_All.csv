@@ -1,0 +1,231 @@
+Name,Category,Subtype,Owner / Event,One-liner
+Axe,Tools,Core,,"Basic woodcutter’s tool to chop trees for logs, kindling, and treeguard aggro if you’re unlucky."
+Luxury Axe,Tools,Core,,Gold-tier axe with more durability for longer chopping sessions.
+Pickaxe,Tools,Core,,"Breaks boulders, statues, and stalagmites to mine stone, ores, and gems."
+Opulent Pickaxe,Tools,Core,,Gold-tier pickaxe with extended durability for marathon mining.
+Shovel,Tools,Core,,"Digs stumps, plants, graves, and uproots items like grass tufts and saplings."
+Regal Shovel,Tools,Core,,Gold-tier shovel that lasts much longer for base landscaping.
+Hammer,Tools,Core,,Deconstructs built structures into partial materials and knocks down statues.
+Pitchfork,Tools,Core,,Lifts turf so you can move biomes around like a deranged landscaper.
+Razor,Tools,Core,,"Shaves beard (Wilson), Beefalo, and splumonkeys for hair and sanity shenanigans."
+Feather Pencil,Tools,Core,,Lets you draw on mini-signs and use the Cartographer’s Desk to share your map.
+Brush,Tools,Core,,Grooms domesticated Beefalo to increase obedience and speed up domestication.
+Bug Net,Tools,Core,,"Catches bees, butterflies, fireflies, and other critters for farms and lamps."
+Fishing Rod,Tools,Core,,Catches river/pond fish and hooks valuables from ponds.
+Garden Digamajig,Tools,Core,,Plows a farm-soil tile and spits out debris to start proper farming.
+Hoe,Tools,Core,,Creates planting holes on farm soil for crop seeds.
+Watering Can,Tools,Core,,Waters farm soil to meet moisture needs each growth stage.
+Torch,Light,Core,,Portable early light source that also ignites things if you sneeze near grass.
+Campfire,Light,Core,,Temporary light/heat source that burns out and leaves ashes.
+Fire Pit,Light,Core,,Permanent fire ring that keeps your base lit without disappearing.
+Endothermic Fire,Light,Core,,Portable cold fire for summer cooling that fizzles in rain.
+Endothermic Fire Pit,Light,Core,,Permanent cold fire that prevents spontaneous combustion season.
+Lantern,Light,Core,,Refillable bright lamp for spelunking and night chores.
+Miner Hat,Light,Core,,Head-slot light for hands-free night work; feed it fuel to keep glowing.
+Pumpkin Lantern,Light,Core,,"Seasonal, spooky jack-o’-lantern that’s decorative light."
+Mushlight,Light,Core,,Base lamp fueled by light bulbs; gentle glow with cute cap customization.
+Glowcap,Light,Core,,"Brighter, color-tintable mushroom lamp that takes bulbs/shrooms as fuel."
+Winona’s Spotlight,Light,Core,,"Stationary, power-hungry beam that tracks and lights players automatically."
+Boat Lantern,Light,Core,,Mountable lamp that lights your boat deck at sea.
+Boat Torch,Light,Core,,Cheaper deck light with shorter reach for quick sea trips.
+Trap,Survival,Core,,"Simple animal snare for rabbits and frogs—set, bait, profit."
+Bird Trap,Survival,Core,,"Snags birds for morsels, feathers, and feather-pen dreams."
+Backpack,Survival,Core,,Adds 8 slots of carry space at the cost of body armor.
+Piggyback,Survival,Core,,Bigger backpack with a speed penalty for hoarders with short legs.
+Insulated Pack,Survival,Core,,Keeps food cold longer like a wearable mini ice box.
+Healing Salve,Survival,Core,,"Small, cheap heal brewed from spider glands and ashes."
+Honey Poultice,Survival,Core,,Bigger heal that trades glands for honey sweetness.
+Straw Roll,Survival,Core,,One-use bedroll to skip the night and wake hungry.
+Fur Roll,Survival,Core,,Reusable bedroll with better rest but still a morning munchies problem.
+Tent,Survival,Core,,Multi-use shelter to skip nights and restore stats at a hunger cost.
+Siesta Lean-to,Survival,Core,,Daytime nap spot to dodge overheating and skip blazing noons.
+Telltale Heart,Survival,Core,,Revives a ghost friend at your health’s expense—true love hurts.
+Thermal Stone,Survival,Core,,Heat-or-cool battery that evens out temperature swings when carried.
+Compass,Survival,Core,,Points to world north and lets you mark bearings with friends.
+Whirly Fan,Survival,Core,,Whimsical breeze maker that boosts speed when you run like a goof.
+Science Machine,Science,Core,,First-tier research station that unlocks basic recipes when prototyped nearby.
+Alchemy Engine,Science,Core,,"Second-tier science that opens advanced survival, fight, and structure crafts."
+Think Tank,Science,Core,,Seafaring research bench that unlocks nautical blueprints.
+Cartographer’s Desk,Science,Core,,Lets you share your explored map with teammates using a feather pencil.
+Boards,Refine,Core,,Four logs pressed into one tidy plank for sturdier builds.
+Cut Stone,Refine,Core,,Polished rock brick that upgrades from rickety to respectable.
+Rope,Refine,Core,,"Twisted grass cord for armor, tools, and tasteful rustic décor."
+Papyrus,Refine,Core,,"Pressed reeds used for books, signs, and delicate science."
+Electrical Doodad,Refine,Core,,Coppery gizmo that electrifies mid-game machinery.
+Purple Gem,Refine,Core,,Combines a red and blue gem into a magical compromise.
+Spear,Fight,Core,,Reliable early weapon that outclasses fists and hurt feelings.
+Grass Suit,Fight,Core,,Disposable armor made of anxiety and grass clippings.
+Log Suit,Fight,Core,,Sturdy wooden armor that halves incoming damage.
+Marble Suit,Fight,Core,,Tanky armor that trades mobility for face-tanking power.
+Football Helmet,Fight,Core,,High-value head armor crafted from pigskin and poor choices.
+Ham Bat,Fight,Core,,Meaty club that hits hard but spoils with time like… meat.
+Boomerang,Fight,Core,,Ranged bonker that returns—catch it or eat 10 free damage.
+Blow Dart,Fight,Core,,Single-shot ranged poke crafted from reeds and sharp opinions.
+Sleep Dart,Fight,Core,,Knocks targets out for easy backstabs or emergency escapes.
+Fire Dart,Fight,Core,,"Ignites enemies and your conscience—great for chaos, bad for forests."
+Bee Mine,Fight,Core,,Buried explosive packet of angry bees triggered by trespassers.
+Tooth Trap,Fight,Core,,Reusable hound-tooth snare that chews on hostile ankles.
+Morning Star,Fight,Core,,Electric mace that shocks wet foes and drains sanity like a disco.
+Weather Pain,Fight,Core,,Wind-gun that shreds mobs and structures with chaotic tornados.
+Pan Flute,Fight,Core,,"Puts nearby creatures to sleep—bosses included, for a bit."
+Scalemail,Fight,Core,,Dragonfly-scale armor that grants fire resistance and retaliatory flames.
+Houndius Shootius,Fight,Core,,Stationary eyeball turret that blasts enemies automatically at base.
+Chest,Structures,Core,,Nine slots of stationary storage to stop backpack Tetris.
+Ice Box,Structures,Core,,Keeps perishables fresh longer with the power of gears and cold.
+Salt Box,Structures,Core,,Even longer food storage if you’ve pillaged the salt biome.
+Sign,Structures,Core,,Placeable label for your base that says 'organization' (or 'chaos').
+Directional Sign,Structures,Core,,Arrow sign you can rotate to point the way to shenanigans.
+Mini Sign,Structures,Core,,Tiny sign that displays drawn icons for chests and farms.
+Fence,Structures,Core,,Low barrier to pen critters or vaguely define property lines.
+Gate,Structures,Core,,Opening section of fence that keeps animals in and friends confused.
+Hay Wall,Structures,Core,,"Weakest wall, mostly decorative and extremely flammable."
+Wood Wall,Structures,Core,,Mid-tier wall that’s actually worth placing early.
+Stone Wall,Structures,Core,,Solid wall for lasting pens and boss-proofing (mostly).
+End Table,Structures,Core,,Table lamp décor that brightens your home and your heart.
+Lightning Rod,Structures,Core,,Attracts lightning so your base doesn’t become a bonfire.
+Scaled Furnace,Structures,Core,,Infernal heater/cooker with infinite fuel once placed.
+Birdcage,Structures,Core,,Holds a bird to convert monster meat into eggs and poop into seeds.
+Wardrobe,Structures,Core,,Lets you change character skins and dress to impress.
+Mushroom Planter,Structures,Core,,Grows mushrooms indoors using rot and patience.
+Salt Lick,Structures,Core,,Keeps Beefalo (and salt-loving mobs) from wandering off.
+Crock Pot,Food,Core,,Turns random ingredients into real meals and fewer messes.
+Drying Rack,Food,Core,,Dehydrates meat into jerky for better health and sanity.
+Bee Box,Food,Core,,Domesticates bees to farm honey like a sticky gold mine.
+Prestihatitator,Magic,Core,,Top-hat powered magic station that opens the spooky arts.
+Shadow Manipulator,Magic,Core,,High-tier dark science for shadowy weaponry and artifacts.
+Meat Effigy,Magic,Core,,Respawn totem that trades max health for a second chance.
+Life Giving Amulet,Magic,Core,,Auto-revive necklace that also trickle-heals when worn.
+Chilled Amulet,Magic,Core,,Keeps you cool in summer and chills nearby foes.
+Night Light,Magic,Core,,Creepy fire that burns nightmare fuel for purple ambiance.
+One-man Band,Magic,Core,,Musical aura that corrals followers and drains sanity with sick riffs.
+Dark Sword,Magic,Core,,High-damage weapon fueled by nightmare edge-lord energy.
+Night Armor,Magic,Core,,Shadow armor with great protection and sanity cost.
+Bat Bat,Magic,Core,,Lifesteal club that repairs your HP while draining sanity.
+Fire Staff,Magic,Core,,Casts firebolts to ignite foes and forests alike.
+Ice Staff,Magic,Core,,Freezes enemies solid for crowd control and style points.
+Telelocator Staff,Magic,Core,,Teleports targets to a focus at the cost of gems and peace.
+Telelocator Focus,Magic,Core,,Ritual altar that anchors teleport targets in place.
+Star Caller’s Staff,Magic,Core,,Summons a dwarf star for powerful stationary light and warmth.
+Deconstruction Staff,Magic,Core,,Refunds most of the materials from a built item with a zap.
+Lazy Explorer,Magic,Core,,Orange-staff cane that short-range teleports you past chores.
+Lazy Forager,Magic,Core,,Amulet that auto-picks nearby loot because you’re royalty.
+Thulecite,Magic,Core,,Refined ruins stone used to craft ancient tier gear and walls.
+Thulecite Wall,Magic,Core,,Super-durable late-game wall for fancy pens and boss arenas.
+Thulecite Club,Magic,Core,,Heavy-hitting weapon with occasional area shockwaves.
+Construction Amulet,Magic,Core,,Green amulet that halves material cost for crafting while worn.
+Magiluminescence,Magic,Core,,Yellow amulet that grants speed and gentle light while equipped.
+Orange Amulet,Magic,Core,,Auto-pickup amulet that vacuums nearby items into your pockets.
+Green Amulet,Magic,Core,,Another name for the construction amulet that discounts crafting.
+Yellow Amulet,Magic,Core,,Glow amulet that brightens nights and keeps you visible.
+Boat Kit,Nautical,Core,,Builds a sturdy modular boat hull for real ocean expeditions.
+Grass Raft Kit,Nautical,Core,,"Cheap, decaying raft for quick errands and one-way trips."
+Anchor Kit,Nautical,Core,,Adds an anchor to your boat to stop drift and hold position.
+Steering Wheel Kit,Nautical,Core,,Lets you properly steer your boat like a functional sailor.
+Mast Kit,Nautical,Core,,Sail mount that turns wind into motion; add sails for speed.
+Winged Sail Kit,Nautical,Core,,"High-end sail for faster travel, courtesy of Malbatross fashion."
+Boat Patch,Nautical,Core,,Repairs hull leaks and damage before your deck becomes sea.
+Oar,Nautical,Core,,Manual propulsion for when the wind (or planning) fails you.
+Driftwood Oar,Nautical,Core,,Stronger oar with better durability for frequent rowers.
+Pinchin’ Winch,Nautical,Core,,Deck winch that dredges trinkets and treasures from the deep.
+Tackle Receptacle,Nautical,Core,,Fishing tech station that unlocks sea lures and floats.
+Sea Fishing Rod,Nautical,Core,,Lets you fish in the ocean with tackle for boss-worthy meals.
+Tin Fishin’ Bin,Nautical,Core,,Boat chest that preserves fish at sea so dinner waits patiently.
+Compost Bin,Farming,Core,,Turns rot and leftovers into fertilizers for stress-free crops.
+Growth Formula Starter,Farming,Core,,Starter fertilizer that boosts the Growth Formula nutrient.
+Bucket-o-Poop,Farming,Core,,Portable poop bundle for mass fertilizing (classic carry-all).
+Premier Gardeneer Hat,Farming,Core,,Upgraded plant-registry hat that reveals detailed crop needs.
+Willow's Lighter,Light/Tool,Character-Exclusive,Willow,"Infinite lighter: tiny light source, lets Willow cook on the go and ignites things at will."
+Bernie!,Combat/Utility,Character-Exclusive,Willow,"Teddy bear that grows into a large fighter when insanity rises, taunting and smacking shadow creatures."
+Dumbbell,Weapon/Training,Character-Exclusive,Wolfgang,Basic weight for training Mightiness; also a throwable melee weapon when needed.
+Golden Dumbbell,Weapon/Training,Character-Exclusive,Wolfgang,"Shinier, sturdier dumbbell that raises Mightiness more efficiently."
+Marble Dumbbell,Weapon/Training,Character-Exclusive,Wolfgang,Heaviest dumbbell; top durability for serious muscle gains.
+Mighty Gym,Structure,Character-Exclusive,Wolfgang,Workout station that rapidly builds Mightiness (and doubles as a dramatic arena prop).
+Sisturn,Structure/Sanity,Character-Exclusive,Wendy,Petal-filled memorial that grants a strong sanity aura and empowers Abigail’s spirit.
+Ghostly Elixir: Revenant Restorative,Consumable/Buff,Character-Exclusive,Wendy,Elixir applied to Abigail to slowly restore her health.
+Ghostly Elixir: Spectral Cure-All,Consumable/Buff,Character-Exclusive,Wendy,Quickly heals Abigail and removes many negative effects.
+Ghostly Elixir: Unyielding Draught,Consumable/Buff,Character-Exclusive,Wendy,Gives Abigail brief invulnerability/defense to bulldoze through danger.
+Ghostly Elixir: Distilled Vengeance,Consumable/Buff,Character-Exclusive,Wendy,Retaliatory effect—Abigail reflects pain back at attackers for a time.
+Ghostly Elixir: Nightshade Nostrum,Consumable/Buff,Character-Exclusive,Wendy,Damage-focused tonic that lets Abigail hit much harder.
+Ghostly Elixir: Vigor Mortis,Consumable/Buff,Character-Exclusive,Wendy,"Hastens Abigail, boosting her movement and attack pace."
+Hardy Circuit,Circuit,Character-Exclusive,WX-78,Boosts max health by a chunk; 1-slot hardware upgrade.
+Super-Hardy Circuit,Circuit,Character-Exclusive,WX-78,Large max-health increase; occupies more slots.
+Processing Circuit,Circuit,Character-Exclusive,WX-78,Increases max sanity; tiny brain upgrade.
+Super-Processing Circuit,Circuit,Character-Exclusive,WX-78,Big sanity boost plus slow sanity regen.
+Gastrogain Circuit,Circuit,Character-Exclusive,WX-78,Raises max hunger; one-slot appetite module.
+Super-Gastrogain Circuit,Circuit,Character-Exclusive,WX-78,Large hunger pool and slower drain.
+Beanbooster Circuit,Circuit,Character-Exclusive,WX-78,Periodic passive healing—built-in repair routine.
+Acceleration Circuit,Circuit,Character-Exclusive,WX-78,Speed boost hardware (fits many slots).
+Super-Acceleration Circuit,Circuit,Character-Exclusive,WX-78,Efficient multi-slot speed boost module.
+Thermal Circuit,Circuit,Character-Exclusive,WX-78,Keeps you warm; creates a small heat aura.
+Refrigerant Circuit,Circuit,Character-Exclusive,WX-78,Keeps you cool; fights overheat and wet heat.
+Electrification Circuit,Circuit,Character-Exclusive,WX-78,Zaps attackers with shocking feedback.
+Illumination Circuit,Circuit,Character-Exclusive,WX-78,Built-in headlamp—hands-free light source.
+Optoelectronic Circuit,Circuit,Character-Exclusive,WX-78,Night-vision style seeing; spot things in the dark.
+Chorusbox Circuit,Circuit,Character-Exclusive,WX-78,Plays a jaunty tune and soothes sanity; tends nearby plants.
+Bookcase,Structure/Storage,Character-Exclusive,Wickerbottom,Stores books and slowly restores their uses over time.
+"Horticulture, Abridged",Book (Magic),Character-Exclusive,Wickerbottom,Instantly grows nearby crops a stage; speedy gardening primer.
+"Horticulture, Expanded",Book (Magic),Character-Exclusive,Wickerbottom,Bigger-batch plant growth for industrial-scale farming.
+Applied Silviculture,Book (Magic),Character-Exclusive,Wickerbottom,Rapidly grows nearby trees and saplings; great for lumber or lures.
+The Angler's Survival Guide,Book (Magic),Character-Exclusive,Wickerbottom,Summons pond fish or boosts fishing prospects (handy for food).
+Practical Rain Rituals,Book (Magic),Character-Exclusive,Wickerbottom,Conjures rain (or halts it later) to control the weather.
+Overcoming Arachnophobia,Book (Magic),Character-Exclusive,Wickerbottom,Calms spiders and manipulates their behavior for safer handling.
+Tempering Temperatures,Book (Magic),Character-Exclusive,Wickerbottom,Gives a brief temperature buffer against heat and cold.
+Lux Aeterna,Book (Magic),Character-Exclusive,Wickerbottom,Creates a pillar of light from above; useful in caves and night work.
+Lux Aeterna Redux,Book (Magic),Character-Exclusive,Wickerbottom,A stronger/longer version of the light beam spell.
+Pyrokinetics Explained,Book (Magic),Character-Exclusive,Wickerbottom,Safely handles flames: snuff or control burning with science.
+Battle Spear,Weapon,Character-Exclusive,Wigfrid,Reliable spear upgrade with extra damage suited for the shieldmaiden.
+Battle Helm,Armor,Character-Exclusive,Wigfrid,Sturdy horned helm that pairs with her aggressive playstyle.
+Battle Song: Warrior’s Reprise,Song (Buff),Character-Exclusive,Wigfrid,Sheet music consumable that grants a temporary combat or utility buff.
+Battle Song: False Confidence,Song (Buff),Character-Exclusive,Wigfrid,Sheet music consumable that grants a temporary combat or utility buff.
+Battle Song: Bel Canto of Courage,Song (Buff),Character-Exclusive,Wigfrid,Sheet music consumable that grants a temporary combat or utility buff.
+Battle Song: Heartrending Ballad,Song (Buff),Character-Exclusive,Wigfrid,Sheet music consumable that grants a temporary combat or utility buff.
+Battle Song: Fire’s Might,Song (Buff),Character-Exclusive,Wigfrid,Sheet music consumable that grants a temporary combat or utility buff.
+Battle Song: Aria of Alacrity,Song (Buff),Character-Exclusive,Wigfrid,Sheet music consumable that grants a temporary combat or utility buff.
+Battle Song: Clear Minded Cadenza,Song (Buff),Character-Exclusive,Wigfrid,Sheet music consumable that grants a temporary combat or utility buff.
+Battle Song: Stoic Symphony,Song (Buff),Character-Exclusive,Wigfrid,Sheet music consumable that grants a temporary combat or utility buff.
+Battle Song: Enlightened Lullaby,Song (Buff),Character-Exclusive,Wigfrid,Sheet music consumable that grants a temporary combat or utility buff.
+Battle Song: Dark Lament,Song (Buff),Character-Exclusive,Wigfrid,Sheet music consumable that grants a temporary combat or utility buff.
+Den Decorating Set,Structure/Spider Care,Character-Exclusive,Webber,Decorates a spider den to pacify local spiders and stop queens from spawning.
+Switcherdoodles (all types),Consumable/Spider Care,Character-Exclusive,Webber,Feed to a spider to transform it into a different type (and befriend it).
+Trusty Tape,Repair/Utility,Character-Exclusive,Winona,Fixes structures and repairs clothing without a sewing kit—cheap and handy.
+Winona's Generator,Power/Structure,Character-Exclusive,Winona,Burns tape and fuel to power her contraptions in a radius.
+Winona's G.E.M.erator,Power/Structure,Character-Exclusive,Winona,Gem-fueled power source for contraptions; long-lasting juice.
+Winona's Spotlight,Light/Structure,Character-Exclusive,Winona,Stationary light that tracks players; requires power to run.
+Winona's Catapult,Defense/Structure,Character-Exclusive,Winona,Automated rock lobber for base defense; requires power.
+Portable Crock Pot,Cooking,Character-Exclusive,Warly,Movable crock pot with some exclusive recipes and faster cook time.
+Portable Seasoning Station,Cooking/Seasoning,Character-Exclusive,Warly,Lets you grind spices and season finished dishes for strong bonuses.
+Seasoning: Garlic Powder,Ingredient/Seasoning,Character-Exclusive,Warly,Seasoning that adds damage reduction to dishes.
+Seasoning: Chili Flakes,Ingredient/Seasoning,Character-Exclusive,Warly,Seasoning that adds extra damage to attacks.
+Seasoning: Honey Crystals,Ingredient/Seasoning,Character-Exclusive,Warly,Seasoning that boosts work speed and movement slightly.
+Seasoning: Salt Crystals,Ingredient/Seasoning,Character-Exclusive,Warly,Seasoning that slows spoilage of the seasoned dish.
+Chef Pouch (Spice Pack),Container,Character-Exclusive,Warly,Small food pack that slows spoilage while you travel.
+Bramble Trap,Trap/Weapon,Character-Exclusive,Wormwood,AoE tooth-trap alternative that pricks any who step near it.
+Bramble Husk,Armor,Character-Exclusive,Wormwood,Armor that retaliates with thorns when you’re struck.
+Compost Wrap,Healing,Character-Exclusive,Wormwood,Self-applied plant poultice that restores health over time.
+Living Log (craftable),Refined/Resource,Character-Exclusive,Wormwood,"Can craft living logs directly, easing magic progression."
+Craftsmerm House,Structure,Character-Exclusive,Wurt,Builds a marshy house to recruit working Merms to your cause.
+Merm Flort-ifications,Structure/Defense,Character-Exclusive,Wurt,Marsh watchtower that spawns a Loyal Merm Guard for defense.
+Royal Tapestry,Structure/Throne,Character-Exclusive,Wurt,Seat a Merm on the tapestry to crown a Merm King and empower your Mermfolk.
+Trusty Slingshot,Weapon,Character-Exclusive,Walter,Signature ranged weapon that fires many special ammo types.
+Slingshot Ammo: Pebbles,Ammo,Character-Exclusive,Walter,"Basic, plentiful stones for the slingshot."
+Slingshot Ammo: Gold Rounds,Ammo,Character-Exclusive,Walter,Hard-hitting rounds made from shiny metal.
+Slingshot Ammo: Marble Rounds,Ammo,Character-Exclusive,Walter,Heavy rounds that pack a punch.
+Slingshot Ammo: Freeze Rounds,Ammo,Character-Exclusive,Walter,Applies freezing like quick ice staff hits.
+Slingshot Ammo: Slow-Down Rounds,Ammo,Character-Exclusive,Walter,Saps enemy movement speed for a while.
+Slingshot Ammo: Poop Pellets,Ammo,Character-Exclusive,Walter,Breaks aggro—makes mobs drop their target.
+Slingshot Ammo: Cursed Rounds,Ammo,Character-Exclusive,Walter,Chance to summon a shadow tentacle on hit.
+Tent Roll (Camper’s Tent),Sleep/Structure,Character-Exclusive,Walter,Deployable tent you can pack back up after use; restores stats overnight.
+Clockmaker's Tools,Tool,Character-Exclusive,Wanda,Clocksmith’s kit used to make and dismantle pocket watches.
+Time Pieces,Ingredient,Character-Exclusive,Wanda,Core component needed for all pocket watches.
+Backstep Watch,Pocket Watch,Character-Exclusive,Wanda,Short blink that rewinds you a few steps and grants brief invulnerability.
+Backtrek Watch,Pocket Watch,Character-Exclusive,Wanda,Set a waypoint and teleport back later—even across shards.
+Ageless Watch,Pocket Watch,Character-Exclusive,Wanda,Rewinds your age by a chunk to stay spry and safe.
+Second Chance Watch,Pocket Watch,Character-Exclusive,Wanda,Revives a dead survivor at their death spot; breaks on use.
+Alarming Clock,Pocket Watch,Character-Exclusive,Wanda,Melee weapon-clock that scales with Wanda’s age and hits very hard.
+Festive Tree Planter,Decoration/Structure,Season/Event,Winter's Feast,Plant and decorate a festive evergreen that drops ornaments and holiday cheer.
+Masonry Oven,Cooking/Structure,Season/Event,Winter's Feast,Seasonal stone oven used to bake special Feast dishes and treats.
+Winter's Feast Table,Structure/Feast,Season/Event,Winter's Feast,Long table for serving holiday meals to your whole server.
+Gift Wrap,Utility,Season/Event,Winter's Feast,Wrap items into a neat present—perfect for secret (and safe) deliveries.
+Mad Scientist Lab,Structure/Crafting,Season/Event,Hallowed Nights,Spooky station for brewing unstable concoctions during the event.
+Cawnival Tree,Structure/Event Hub,Season/Event,Midsummer Cawnival,A great tree to host the Cawnival and hang shiny trinkets.
+Cawnival Booth Kits (various),Mini-games/Structures,Season/Event,Midsummer Cawnival,Pop-up game booths for the festival—earn tokens with carnival challenges.
